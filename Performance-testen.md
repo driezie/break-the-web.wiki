@@ -115,11 +115,11 @@ Dit waren geen fouten maar die kunnen de website wel verbeteren:
 
 Ik heb een foto test gemaakt op [Cloudinary | Website image speed test](https://webspeedtest.cloudinary.com/results/240415_BiDc7R_7S5), hierop heb ik gevonden dat de fotos niet hele goeie kwaliteit zijn voor de groottes.
 
-Ik heb gezien dat header_1024x300.png het langste erover doet om te laden. Dit is 3.26 seconden.
+Ik heb gezien dat header_1024x300.png het langste erover doet om te laden. Dit is 3.26 seconden. Je zou dit op kunnen lossen door verschillende fotos of fotos op maat van de banner
 
-> [https://www.tweevv.nl/wp-content/uploads/header_1024x300.png](https://www.tweevv.nl/wp-content/uploads/header_1024x300.png)
+[https://www.tweevv.nl/wp-content/uploads/header_1024x300.png](https://www.tweevv.nl/wp-content/uploads/header_1024x300.png)
+
 ![image](https://github.com/driezie/break-the-web/assets/80174866/3537d036-24db-4602-9582-8b15b0bbb19c)
-
 
 
 ![Screenshot 2024-04-15 at 12 39 45](https://github.com/driezie/break-the-web/assets/80174866/3363629b-2e4a-4cc9-8741-1d7bf7707d11)
@@ -128,10 +128,8 @@ Ik heb gezien dat header_1024x300.png het langste erover doet om te laden. Dit i
 Bron: [Cloudinary](https://cloudinary.com/)
 
 
-
-
 # Criteria
-- [ ] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 features onderzocht
-- [ ] Er is uitgezocht en gedocumenteerd welke problemen de features kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
-- [ ] Er is uitgezocht en gedocumenteerd hoe je dit kunt testen (hoe kun je een feature ‘uitzetten’ in je browser)
-- [ ] Er is uitgezocht en gedocumenteerd hoe je de problemen zou kunnen fixen
+- [x] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 features onderzocht
+- [x] Er is uitgezocht en gedocumenteerd welke problemen de features kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
+- [x] Er is uitgezocht en gedocumenteerd hoe je dit kunt testen (hoe kun je een feature ‘uitzetten’ in je browser)
+- [x] Er is uitgezocht en gedocumenteerd hoe je de problemen zou kunnen fixen
