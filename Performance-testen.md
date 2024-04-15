@@ -35,34 +35,31 @@ De fouten of performance fouten waren:
 ![Screenshot 2024-04-15 at 11 53 53](https://github.com/driezie/break-the-web/assets/80174866/4f3bb995-aebb-4360-afd0-d3e588e4e7f5)
 
 - Enable text compression Potential savings of 639 KiB
-> Text-based resources should be served with compression (gzip, deflate or brotli) to minimize total network bytes. [Learn more about text compression](https://developer.chrome.com/docs/lighthouse/performance/uses-text-compression/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
+> Door text te zippen door middel van gzip, deflate of brotli kan de de pagina veel sneller inladen. Ik heb zelf even bekeken wat text compressie is door een van deze compressie methodes op te zoeken.
+
+_Informatie_
+> Gzip wordt ook vaak gebruikt door [browsers](https://nl.wikipedia.org/wiki/Webbrowser) en [webservers](https://nl.wikipedia.org/wiki/Webserver) om de hoeveelheid dataverkeer te verminderen en daarmee gebruikers een snellere ervaring te geven. Het is onderdeel van de [HTTP](https://nl.wikipedia.org/wiki/HTTP)-standaard. Naast gzip wordt ook vaak [Brotli](https://nl.wikipedia.org/w/index.php?title=Brotli&action=edit&redlink=1) gebruikt, een modernere versie met betere prestaties. Het is voor webservers mogelijk om Brotli en gzip tegelijk te ondersteunen (een browser geeft zelf aan welk algoritmes ondersteund worden).
 
 - Eliminate render-blocking resources Potential savings of 1,320 ms
-> Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles. [Learn how to eliminate render-blocking resources](https://developer.chrome.com/docs/lighthouse/performance/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
-WordPress
-There are a number of WordPress plugins that can help you [inline critical assets](https://wordpress.org/plugins/search/critical+css/?utm_source=lighthouse&utm_medium=devtools) or [defer less important resources](https://wordpress.org/plugins/search/defer+css+javascript/?utm_source=lighthouse&utm_medium=devtools). Beware that optimizations provided by these plugins may break features of your theme or plugins, so you will likely need to make code changes.
+> De bronnen op je pagina houden de eerste verflaag tegen. Probeer belangrijke JS/CSS inline te plaatsen en stel het laden van niet-kritieke JS/stijlen uit. [Lees hier meer over hoe je dit kan verbeteren](https://developer.chrome.com/docs/lighthouse/performance/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools)
 
 - Serve images in next-gen formats Potential savings of 6,257 KiB
-> Image formats like WebP and AVIF often provide better compression than PNG or JPEG, which means faster downloads and less data consumption. [Learn more about modern image formats](https://developer.chrome.com/docs/lighthouse/performance/uses-webp-images/?utm_source=lighthouse&utm_medium=devtools).
-WordPress
-Consider using the [Performance Lab](https://wordpress.org/plugins/performance-lab/?utm_source=lighthouse&utm_medium=devtools) plugin to automatically convert your uploaded JPEG images into WebP, wherever supported.
+> Door de fotos/afbeeldingen te herbouwen naar WebP en/of AVIF geeft betere performance dan PNG of JPEG. Dit betekent dat de download snelheid van de pagina beter is en kost minder data om de pagina te laden. 
 
 - Largest Contentful Paint element 2,420 ms
-> This is the largest contentful element painted within the viewport. [Learn more about the Largest Contentful Paint element](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/?utm_source=lighthouse&utm_medium=devtools)LCP
+> Deze verteld dat er op deze pagina een foto/element is dat heel veel data kost om te laden. [Bekijk hier meer informatie](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/?utm_source=lighthouse&utm_medium=devtools)
 
 - Reduce unused CSS Potential savings of 509 KiB
-> Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
+> Door het verminderen van CSS gebruik in de website kan je de pagina veel sneller laten laden. Bekijk hier [unused css rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools)
 
 - Reduce unused JavaScript Potential savings of 577 KiB
-> Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/?utm_source=lighthouse&utm_medium=devtools).LCP
+> Door het verminderen van JS gebruik in de website kan je de pagina veel sneller laten laden en kost minder bytes door het netwerk. Bekijk hier [unused js rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/?utm_source=lighthouse&utm_medium=devtools)
 
 - Minify CSS Potential savings of 12 KiB
-> Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
-WordPress
-A number of [WordPress plugins](https://wordpress.org/plugins/search/minify+css/?utm_source=lighthouse&utm_medium=devtools) can speed up your site by concatenating, minifying, and compressing your styles. You may also want to use a build process to do this minification up-front if possible.
+> Dit verteld eigenlijk hetzelfde als ***Reduce unused CSS Potential savings***. Door het verminderen van CSS gebruik in de website kan je de pagina veel sneller laten laden. Bekijk hier [unused css rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools)
 
 - Page prevented back/forward cache restoration 1 failure reason
-> Many navigations are performed by going back to a previous page, or forwards again. The back/forward cache (bfcache) can speed up these return navigations. [Learn more about the bfcache](https://developer.chrome.com/docs/lighthouse/performance/bf-cache/?utm_source=lighthouse&utm_medium=devtools)
+> Door het gebruik van *bfcache* kan je de pagina versnellen zodat de pagina niet helemaal opnieuw hoeft te laden maar de "cache" wordt op geslagen, [lees hier meer](ttps://developer.chrome.com/docs/lighthouse/performance/bf-cache/?utm_source=lighthouse&utm_medium=devtools)
 
 Dit waren geen fouten maar die kunnen de website wel verbeteren:
 - Minify JavaScript Potential savings of 3 KiB
@@ -80,37 +77,28 @@ Bij het testen van de mobiel heb ik een 55 als resultaat gekregen. Dit is in alg
 
 De fouten of performance fouten waren:
 - Largest Contentful Paint element 26,280 ms
-> This is the largest contentful element painted within the viewport. [Learn more about the Largest Contentful Paint element](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/?utm_source=lighthouse&utm_medium=devtools)LCP
+> Deze verteld dat er op deze pagina een foto/element is dat heel veel data kost om te laden. [Bekijk hier meer informatie](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/?utm_source=lighthouse&utm_medium=devtools)
 
 - Eliminate render-blocking resources Potential savings of 7,080 ms
-> Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles. [Learn how to eliminate render-blocking resources](https://developer.chrome.com/docs/lighthouse/performance/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
+> De bronnen op je pagina houden de eerste verflaag tegen. Probeer belangrijke JS/CSS inline te plaatsen en stel het laden van niet-kritieke JS/stijlen uit. [Lees hier meer over hoe je dit kan verbeteren](https://developer.chrome.com/docs/lighthouse/performance/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools)
 
 - Enable text compression Potential savings of 639 KiB
-> Text-based resources should be served with compression (gzip, deflate or brotli) to minimize total network bytes. [Learn more about text compression](https://developer.chrome.com/docs/lighthouse/performance/uses-text-compression/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
+> Door text te zippen door middel van gzip, deflate of brotli kan de de pagina veel sneller inladen. Ik heb zelf even bekeken wat text compressie is door een van deze compressie methodes op te zoeken.
 
 - Reduce unused CSS Potential savings of 513 KiB
-> Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
-
-- Reduce initial server response time Root document took 1,480 ms
-> Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
+> Door het verminderen van CSS gebruik in de website kan je de pagina veel sneller laten laden. Bekijk hier [unused css rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools)
 
 - Serve images in next-gen formats Potential savings of 5,150 KiB
-> Image formats like WebP and AVIF often provide better compression than PNG or JPEG, which means faster downloads and less data consumption. [Learn more about modern image formats](https://developer.chrome.com/docs/lighthouse/performance/uses-webp-images/?utm_source=lighthouse&utm_medium=devtools).
+> Door de fotos/afbeeldingen te herbouwen naar WebP en/of AVIF geeft betere performance dan PNG of JPEG. Dit betekent dat de download snelheid van de pagina beter is en kost minder data om de pagina te laden. 
 
 - Properly size images Potential savings of 307 KiB
-> Serve images that are appropriately-sized to save cellular data and improve load time. [Learn how to size images](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools).
+> Zorg ervoor dat de fotos goeie grote is zodat je niet een te grote foto hebt zodat je een deel van de foto nooit ziet. [Bekijk hier meer informatie](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools)
 
 - Reduce unused JavaScript Potential savings of 577 KiB
-> Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/?utm_source=lighthouse&utm_medium=devtools).LCP
+> Door het verminderen van JS gebruik in de website kan je de pagina veel sneller laten laden en kost minder bytes door het netwerk. Bekijk hier [unused js rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/?utm_source=lighthouse&utm_medium=devtools)
 
 - Minify CSS Potential savings of 12 KiB
-> Minifying CSS files can reduce network payload sizes. [Learn how to minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
-
-- Preconnect to required origins Potential savings of 300 ms
-> Consider adding preconnect or dns-prefetch resource hints to establish early connections to important third-party origins. [Learn how to preconnect to required origins](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/?utm_source=lighthouse&utm_medium=devtools).FCPLCP
-
-- Page prevented back/forward cache restoration 1 failure reason
-> Many navigations are performed by going back to a previous page, or forwards again. The back/forward cache (bfcache) can speed up these return navigations. [Learn more about the bfcache](https://developer.chrome.com/docs/lighthouse/performance/bf-cache/?utm_source=lighthouse&utm_medium=devtools)
+> Dit verteld eigenlijk hetzelfde als ***Reduce unused CSS Potential savings***. Door het verminderen van CSS gebruik in de website kan je de pagina veel sneller laten laden. Bekijk hier [unused css rules by developer.chrome.com](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/?utm_source=lighthouse&utm_medium=devtools)
 
 Dit waren geen fouten maar die kunnen de website wel verbeteren:
 - Minify JavaScript Potential savings of 3 KiB
