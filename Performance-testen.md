@@ -8,7 +8,7 @@ Zoek uit hoe je de feature kan testen. Onderzoek de problemen, cijfers en/of men
 
 Quick naviagatie
 - Performance test & Internet snelheid 
-- - Desktop Performance
+- - [Desktop Performance](https://github.com/driezie/break-the-web/wiki/Performance-testen#desktop-performance)
 - - Mobiel Performance
 - [Afbeeldingen](https://github.com/driezie/break-the-web/wiki/Performance-testen#afbeeldingen)
 - [Kleur & Kleurenblind](#kleur--kleurenblindsheid)
