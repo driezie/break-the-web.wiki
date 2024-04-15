@@ -11,6 +11,7 @@ Quick naviagatie
 - - Desktop Performance
 - - Mobiel Performance
 - Afbeeldingen
+- Kleur & Kleurenblind
 
 # Mijn resultaten
 De website die ik wil testen is van een volleybal team in mijn omgeving. Dit is [TweeVV | Volleybalvereniging](https://www.tweevv.nl/)
@@ -126,6 +127,24 @@ Ik heb gezien dat header_1024x300.png het langste erover doet om te laden. Dit i
 
 
 Bron: [Cloudinary](https://cloudinary.com/)
+
+## Kleur & kleurenblindsheid
+
+### Kleur
+#### Kleur contrast
+De kleuren van TweeVV matchen best goed met elkaar omdat dit een duidelijke contrast is namenlijk blauw en wit.
+
+![Screenshot 2024-04-15 at 13 06 22](https://github.com/driezie/break-the-web/assets/80174866/6fd2ae52-a8aa-4425-9c6e-f55c4498a7cd)
+
+Bij deze kleuren heeft het een contrast van 16.58. Dit contrast haalt alle Compiances voor de regels van de WCAG richtlijnen.
+
+![Screenshot 2024-04-15 at 13 09 04](https://github.com/driezie/break-the-web/assets/80174866/79d6b5bf-ccac-4c73-9b18-8777cd6793f0)
+
+Bij de tabjes met alle links is het hetzelfde geval de achtergrond kleur met ongeveer #1c305c als background en #e2e6e9 als text kleur haalt alle richtlijnen van het contrast ratio van 10.28 en WCAG richtlijnen.
+
+#### Kleuenblind testen
+Omdat ik zelf ook kleurenblind zal ik dit ook in mijn onderzoek doen. Dit is een goeie bewijslast voor het invullen van "kleurenblind testen".
+Voor mijn (Prontan) kleurenblindsheid zie ik een duidelijk verschil in alle knoppen. Deze zien er duidelijk uit en zelfs van 2 meter vanaf mijn toetsenboord zie ik de website heel goed en de tekst goed duidelijk.
 
 
 # Criteria
