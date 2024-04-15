@@ -10,6 +10,7 @@ Quick naviagatie
 - Performance test & Internet snelheid 
 - - Desktop Performance
 - - Mobiel Performance
+- Afbeeldingen
 
 # Mijn resultaten
 De website die ik wil testen is van een volleybal team in mijn omgeving. Dit is [TweeVV | Volleybalvereniging](https://www.tweevv.nl/)
@@ -108,8 +109,23 @@ Dit waren geen fouten maar die kunnen de website wel verbeteren:
 - Avoid enormous network payloads Total size was 8,901 KiB
 
 
+## Afbeeldingen
+![Screenshot 2024-04-15 at 12 35 43](https://github.com/driezie/break-the-web/assets/80174866/b747c239-c973-43e5-860e-bb13f228cc09)
 
 
+Ik heb een foto test gemaakt op [Cloudinary | Website image speed test](https://webspeedtest.cloudinary.com/results/240415_BiDc7R_7S5), hierop heb ik gevonden dat de fotos niet hele goeie kwaliteit zijn voor de groottes.
+
+Ik heb gezien dat header_1024x300.png het langste erover doet om te laden. Dit is 3.26 seconden.
+
+> [https://www.tweevv.nl/wp-content/uploads/header_1024x300.png](https://www.tweevv.nl/wp-content/uploads/header_1024x300.png)
+![image](https://github.com/driezie/break-the-web/assets/80174866/3537d036-24db-4602-9582-8b15b0bbb19c)
+
+
+
+![Screenshot 2024-04-15 at 12 39 45](https://github.com/driezie/break-the-web/assets/80174866/3363629b-2e4a-4cc9-8741-1d7bf7707d11)
+
+
+Bron: [Cloudinary](https://cloudinary.com/)
 
 
 
