@@ -7,8 +7,8 @@ Onderzoek met een groepje onderstaande features. Dat betekent uitvogelen wat het
 Zoek uit hoe je de feature kan testen. Onderzoek de problemen, cijfers en/of meningen. Bedenk ook hoe je de problemen zou kunnen oplossen. Documenteer je bevindingen en geef een presentatie.
 
 Quick naviagatie
-- Performance test & Internet snelheid 
-- - [Desktop Performance](https://github.com/driezie/break-the-web/wiki/Performance-testen#desktop-performance)
+- [Performance test & Internet snelheid ](#performance-test--internet-snelheid)
+- - [Desktop Performance](#desktop-performance)
 - - Mobiel Performance
 - [Afbeeldingen](https://github.com/driezie/break-the-web/wiki/Performance-testen#afbeeldingen)
 - [Kleur & Kleurenblind](#kleur--kleurenblindsheid)
