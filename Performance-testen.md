@@ -12,6 +12,7 @@ Quick naviagatie
 - - [Mobiel Performance](#mobiel-performance)
 - [Afbeeldingen](#afbeeldingen)
 - [Kleur & Kleurenblind](#kleur--kleurenblindsheid)
+- [Javascript]()
 
 # Mijn resultaten
 De website die ik wil testen is van een volleybal team in mijn omgeving. Dit is [TweeVV | Volleybalvereniging](https://www.tweevv.nl/)
