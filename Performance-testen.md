@@ -1,3 +1,6 @@
+
+![Screenshot 2024-04-19 at 10 48 01](https://github.com/driezie/break-the-web/assets/80174866/1dcef40f-3058-4cd5-a314-d6a7ad553bb0)
+
 # Doel van deze opdracht
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 
