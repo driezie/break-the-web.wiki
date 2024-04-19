@@ -147,6 +147,15 @@ Omdat ik zelf ook kleurenblind zal ik dit ook in mijn onderzoek doen. Dit is een
 Voor mijn (Prontan) kleurenblindsheid zie ik een duidelijk verschil in alle knoppen. Deze zien er duidelijk uit en zelfs van 2 meter vanaf mijn toetsenboord zie ik de website heel goed en de tekst goed duidelijk.
 
 
+## Javascript
+
+Ik heb ook de javascript getest, hierbij ben ik achter gekomen dat de hooft menu weg gaat als de javascript uit staat. Ik weet niet waarom maar omdat dit is gemaakt met wordpress en de hover effecten ook denk ik dat het komt door wordpress. Belanrijke links zijn wel beschikbaar in de footer van de website.
+
+![Screenshot 2024-04-19 at 10 37 47](https://github.com/driezie/break-the-web/assets/80174866/2a04de36-57ee-486c-aae5-3c7c32433fb3)
+![Screenshot 2024-04-19 at 10 38 28](https://github.com/driezie/break-the-web/assets/80174866/8d925393-ddb1-4896-9ede-2227f00bfb15)
+![Screenshot 2024-04-19 at 10 38 46](https://github.com/driezie/break-the-web/assets/80174866/795ce220-2d3a-4369-aafc-ec3ceb5c41c7)
+
+
 # Criteria
 - [x] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 features onderzocht
 - [x] Er is uitgezocht en gedocumenteerd welke problemen de features kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
